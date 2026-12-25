@@ -20,7 +20,7 @@ small{display:block;min-height:22px;color:#902d1d}svg{width:64px;height:auto}
 (()=>{
 const form=document.querySelector('form'),field=form.querySelector('input'),status=form.querySelector('small'),btn=form.querySelector('button')
 let parcel
-function load(){return fetch('./parcel.bin?v=2',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.arrayBuffer()}).catch(()=>null)}
+function load(){return fetch('./parcel.bin?v=3',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.arrayBuffer()}).catch(()=>null)}
 parcel=load()
 form.onsubmit=async e=>{
  e.preventDefault()
